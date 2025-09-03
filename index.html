@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Demo: content-visibility:auto</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+
+  <body>
+    <div class="controls">
+      <label
+        ><input id="toggle" type="checkbox" checked />
+        <strong>content-visibility:auto</strong> enabled</label
+      >
+      <label
+        >Sections:
+        <input
+          id="count"
+          type="number"
+          min="20"
+          max="800"
+          step="20"
+          value="240"
+      /></label>
+      <button id="refresh">Refresh</button>
+
+      <button id="scrollend">Scroll to end</button>
+      <span class="hint"
+        >Tip: Record in the Performance tab. For reload comparison, use ?cv=true
+        or ?cv=false.</span
+      >
+      <a href="?cv=true" class="hint">CV on</a>
+      <a href="?cv=false" class="hint">CV off</a>
+    </div>
+
+    <main id="app"></main>
+    <div class="spacer"></div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
